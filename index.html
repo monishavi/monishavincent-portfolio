@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monisha Vincent | Portfolio 2026</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(-45deg,#ff9a9e,#fad0c4,#a18cd1,#84fab0);
+  background-size:400% 400%;
+  animation: gradientMove 12s ease infinite;
+  color:#222;
+  scroll-behavior:smooth;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+  background:rgba(255,255,255,0.4);
+  backdrop-filter:blur(12px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#222;
+  font-weight:600;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ff4e50;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding-top:100px;
+  flex-wrap:wrap;
+  text-align:left;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero-text h1{
+  font-size:48px;
+}
+
+.hero-text p{
+  margin-top:15px;
+  line-height:1.6;
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,#ff4e50,#f9d423);
+  color:white;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+.floating{
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0);}
+}
+
+/* SECTIONS */
+section{
+  padding:100px 10%;
+  text-align:center;
+}
+
+h2{
+  font-size:36px;
+  margin-bottom:50px;
+}
+
+/* GRID CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.6);
+  backdrop-filter:blur(15px);
+  padding:25px;
+  border-radius:20px;
+  transition:0.5s;
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:contain;
+  margin-bottom:15px;
+}
+
+.card:hover{
+  transform:translateY(-12px) scale(1.05);
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.profile-img{
+  width:280px;
+  height:280px;
+  object-fit:cover;
+  border-radius:50%;
+  border:6px solid white;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:rgba(255,255,255,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Monisha V</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#internships">Internships</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#hackathons">Hackathons</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+<div class="hero-text">
+<h1>Hi, I'm MonishaVincent 👋</h1>
+<p>
+A passionate Information Technology student focused on building innovative
+solutions in Web Development and Artificial Intelligence.
+I enjoy solving real-world problems, participating in hackathons,
+and continuously upgrading my technical skills.
+</p>
+<button class="btn">Explore My Work</button>
+</div>
+<img class="floating" src="C:\Users\monis\Downloads\Monisha.png.jpg" width="260">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="cards">
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png">
+<p>Dedicated IT student (2023–2027) with strong interest in Full Stack Development and AI technologies.</p>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2>Education</h2>
+<div class="cards">
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/201/201818.png">
+<h3>B.Tech Information Technology</h3>
+<p>2023–2027 | CGPA: 8.46</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+<h3>HSC & SSLC</h3>
+<p>HSC: 92% | SSLC: 90%</p>
+</div>
+</div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships">
+<h2>Internships</h2>
+<div class="cards">
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+<h3>IoT Intern</h3>
+<p>Spectrum Embedded Solutions (May–June 2025) – Worked on LED Destination Display project.</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+<h3>AI Intern</h3>
+<p>Learn Flu (Aug–Oct 2024) – Completed AI & ML training with hands-on project implementation.</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+<h3>Diploma in Computer Applications</h3>
+<p>Completed DCA with Grade A covering C, C++, OOP, HTML, MS Office.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="cards">
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png">
+<h3>Restaurant Table Reservation System</h3>
+<p>Mobile app for efficient restaurant booking management.</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/2721/2721295.png">
+<h3>Freelancer Task Management Platform</h3>
+<p>Backend system built using Spring Boot & MySQL.</p>
+</div>
+
+</div>
+</section>
+
+<!-- HACKATHONS -->
+<section id="hackathons">
+<h2>Hackathons & Events</h2>
+<div class="cards">
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/3063/3063825.png">
+<h3>Paper Presentation – ROBOTICS</h3>
+<p>Presented at BARNSTROMZ-2k24, Hindustan Institute of Technology (25.09.24).</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/4149/4149672.png">
+<h3>TECH QUENCH Coding Competition</h3>
+<p>Participated at Sri Krishna College of Technology (27.07.24).</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/2010/2010990.png">
+<h3>Smart India Hackathon</h3>
+<p>Participated in college-level SIH at SKCT.</p>
+</div>
+
+<div class="card floating">
+<img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png">
+<h3>PixelPunk – App Design Contest</h3>
+<p>Participated in PixelPunk organized by Encipher’s Club (Jan 2025).</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: v0209monii@gmail.com</p>
+<p>LinkedIn: <a href="#" style="color:#ff4e50;">Visit Profile</a></p>
+</section>
+
+<footer>
+© 2026 Monisha Vincent | Innovative Portfolio ✨
+</footer>
+
+</body>
+</html>
